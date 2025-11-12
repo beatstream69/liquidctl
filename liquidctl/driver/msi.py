@@ -341,6 +341,12 @@ class MpgCooler(UsbHidDriver):
             "MSI MEG CoreLiquid S360",
             {"fan_count": 3},
         ),
+        (
+            0x0DB0,
+            0x6A04,
+            "MSI MEG CoreLiquid S280",
+            {"fan_count": 3},
+        ),
     ]
     HAS_AUTOCONTROL = True
 
